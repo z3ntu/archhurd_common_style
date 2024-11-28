@@ -1,19 +1,19 @@
 SASS ?= sass
 
-all: css
+all: sass-output
 
 .PHONY: sass-watcher
 sass-watcher:
-	@mkdir -p css
-	$(SASS) --watch sass/archlinux.scss:css/archlinux.css sass/navbar.scss:css/navbar.css
+	@mkdir -p sass-output
+	$(SASS) --watch sass/archlinux.scss:sass-output/archlinux.css sass/navbar.scss:sass-output/navbar.css
 
-.PHONY: css
-css: archlinux.css navbar.css
+.PHONY: sass-output
+sass-output: archlinux.css navbar.css base.css generic.css
 
 %.css:
-	@mkdir -p css
-	$(SASS) -t compressed sass/$(subst .css,.scss,$@) css/$@
+	@mkdir -p sass-output
+	$(SASS) -t compressed sass/$(subst .css,.scss,$@) sass-output/$@
 
 .PHONY:
 clean:
-	rm -rf css
+	rm -rf sass-output
