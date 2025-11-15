@@ -17,6 +17,7 @@ $archnavbar-border: 5px solid $archlinux-blue !default;
 	border-bottom: $archnavbar-border !important;
 	min-height: $archnavbar-logo-height !important;
 	padding: 10px 15px !important;
+	box-sizing: unset;
 
 	#logo {
 		background: rgba(0, 0, 0, 0) $archnavbar-logo no-repeat scroll 0 0 !important;

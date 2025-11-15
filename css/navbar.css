@@ -17,6 +17,7 @@
     border-bottom: var(--archnavbar-border) !important;
     min-height: var(--archnavbar-logo-height) !important;
     padding: 10px 15px !important;
+    box-sizing: unset;
 
     #logo {
         background: rgba(0, 0, 0, 0) var(--archnavbar-logo) no-repeat scroll 0 0 !important;
